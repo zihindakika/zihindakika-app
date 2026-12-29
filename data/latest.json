@@ -1,12 +1,12 @@
 {
-  "id": "44387a2ee891",
+  "id": "86221522fc9f",
   "title": "Başlamayı Kolaylaştıran 20 Saniye Kuralı",
   "hook": "Bir işi sürekli erteliyorsan sorun her zaman motivasyon olmayabilir; bazen başlangıç çok fazla sürtünme yaratır.",
   "narration": "Bir işi sürekli erteliyorsan sorun her zaman motivasyon olmayabilir; bazen başlangıç çok fazla sürtünme yaratır. Yapmak istediğin davranışın ilk adımını yaklaşık yirmi saniye kolaylaştırmayı dene. Akşamdan çalışma dosyanı açık bırakmak, spor kıyafetini görünür yere koymak veya okuyacağın kitabı masaya hazırlamak buna örnek. Tersi de işe yarar: azaltmak istediğin davranışı birkaç adım zorlaştır. Telefonu başka odaya bırakmak gibi. Küçük çevre düzenlemeleri iradeyi sihirli biçimde artırmaz; yalnızca doğru davranışa başlamayı daha zahmetsiz hale getirir. Bunu denemek için bugün yalnızca tek bir küçük değişiklik seç ve günün sonunda işe yarayıp yaramadığını gözlemle. Sonucu değil, başlangıcı kolaylaştırmaya odaklan.",
   "caption": "Başlamayı Kolaylaştıran 20 Saniye Kuralı — Bugün deneyebileceğin küçük bir zihinsel araç. #zihindakika #davranışbilimi #kişiselgelişim",
   "category": "Davranış Bilimi",
-  "slot": "20:30",
-  "generated_at": "2026-12-29T00:49:51.414779+00:00",
+  "slot": "17:30",
+  "generated_at": "2026-12-29T21:00:13.512503+00:00",
   "source": "fallback",
   "model": "qwen2.5:3b",
   "status": "Video hazır • önizle ve karar ver",
@@ -15,5 +15,5 @@
   "duration_seconds": 42.01,
   "voice_engine": "Piper Fettah • kalite yedeği",
   "render_version": "V3.0",
-  "updated_at": "2026-12-29T00:51:03.253737+00:00"
+  "updated_at": "2026-12-29T21:01:43.907234+00:00"
 }
